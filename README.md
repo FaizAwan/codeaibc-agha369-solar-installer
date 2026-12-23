@@ -1,2 +1,5 @@
-# codeaibc-agha369-solar-installer
-solar-installer by Muhammad Masna
+# solar-installer
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/solar-installer/
